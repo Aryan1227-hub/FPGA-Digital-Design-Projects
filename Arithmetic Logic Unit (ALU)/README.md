@@ -32,3 +32,8 @@ compare actual ALU outputs against expected results.
 ## Results
 Add simulation waveforms and verified test results
 here once confirmed.
+
+## Simulation Results
+The following screenshot illustrates the ALU simulation
+performed in AMD Vivado.
+![ALU Simulation](alu-simulation.png)
